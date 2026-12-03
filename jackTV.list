@@ -1,9 +1,9 @@
 # Shadowrocket Rules
 # Source: jackTV.m3u
-# Purpose: Route jackTV live-stream domains directly
+# Purpose: Route jackTV live-stream domains through proxy
 # Matched stream URLs: 211
 # Unique stream domains: 3
 
-DOMAIN-SUFFIX,cdn.qd.je,DIRECT
-DOMAIN-SUFFIX,php.946985.filegear-sg.me,DIRECT
-DOMAIN-SUFFIX,php.jdshipin.com,DIRECT
+DOMAIN-SUFFIX,cdn.qd.je,PROXY
+DOMAIN-SUFFIX,php.946985.filegear-sg.me,PROXY
+DOMAIN-SUFFIX,php.jdshipin.com,PROXY
